@@ -1,0 +1,9 @@
+{
+  "name": "Counter Caf\u00e9 POS",
+  "short_name": "Counter POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#354bb5",
+  "icons": []
+}
